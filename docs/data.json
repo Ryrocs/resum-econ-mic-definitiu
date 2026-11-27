@@ -1,31 +1,23 @@
 {
-  "date": "20 de novembre del 2026",
-  "generatedAt": "2026-11-20T16:16:27.330Z",
-  "intro": "La setmana econòmica ha estat marcada per una combinació de resiliència en el creixement, però amb persistents pressions inflacionistes i l'anticipació d'apujades de tipus d'interès per part dels bancs centrals, mentre els mercats mostraven cautela i sorgien noves preocupacions sobre la ciberseguretat en infraestructures crítiques.",
+  "date": "27 de novembre del 2026",
+  "generatedAt": "2026-11-27T17:33:30.450Z",
+  "intro": "Una setmana marcada per la moderació de la inflació a Espanya i França, l'anunci del nou president del BCE, i la persistent influència de les tensions geopolítiques en els mercats energètics i l'optimisme caut en els borsaris.",
   "sections": [
     {
       "emoji": "📊",
       "title": "Macroeconomia",
       "items": [
         {
-          "headline": "La inflació a l'eurozona continua a l'alça",
-          "detail": "La inflació preliminar de l'IPC harmonitzat (HICP) per a l'eurozona va pujar al 4,0% interanual a l'octubre, des del 3,8% anterior, impulsada principalment per l'augment dels preus de l'energia. La Comissió Europea preveu una inflació anual del 3,2% per a l'eurozona el 2026 i del 3,1% el 2027."
+          "headline": "La inflació es modera a Espanya i Europa al novembre",
+          "detail": "L'IPC provisional a Espanya va baixar fins al 4,1% interanual al novembre, vuit dècimes menys que a l'octubre, impulsat principalment per l'abaratiment dels combustibles. La inflació subjacent també va descendir al 2,6%. A l'Eurozona, s'espera que la inflació general es moderi fins al 3,9% al novembre, des del 4,0% d'octubre, mentre que la inflació subjacent es mantindria estable al 2,6%."
         },
         {
-          "headline": "Inflació espanyola estable, però amb previsions a l'alça",
-          "detail": "La taxa d'inflació interanual a Espanya es va mantenir en el 4,9% a l'octubre, el mateix nivell que al setembre, amb la inflació subjacent sense canvis en el 3,1%. Funcas preveu una inflació del 4,6% per a novembre i desembre, amb una mitjana anual del 3,7%."
+          "headline": "Expectatives de pujada de tipus del BCE i nou lideratge",
+          "detail": "El Banc Central Europeu (BCE) va mantenir els tipus d'interès en la seva última reunió, però s'espera una possible pujada de 0,25 punts percentuals al desembre, fins al 2,75% en el tipus de dipòsit, a causa de les pressions inflacionistes persistents. A més, Pablo Hernández de Cos, actual governador del Banc d'Espanya, ha estat nomenat nou president del BCE i substituirà Christine Lagarde el 7 de febrer."
         },
         {
-          "headline": "El BCE s'encamina cap a una apujada de tipus",
-          "detail": "La pròxima decisió de política monetària del Banc Central Europeu (BCE) és el 17 de desembre de 2026, i els mercats monetaris i els economistes anticipen una apujada de 25 punts bàsics, que elevaria el tipus de la facilitat de dipòsit del 2,50% al 2,75%. A més, el 25 de novembre es debatrà un possible augment del requisit de reserves mínimes dels bancs de l'1% al 2%."
-        },
-        {
-          "headline": "Espanya lidera el creixement de l'eurozona",
-          "detail": "La Comissió Europea ha millorat les previsions de creixement d'Espanya fins al 2,6% del PIB per al 2026 i el 2,1% per al 2027, posicionant-la com la gran economia de la UE que més creix. El PIB de la zona euro va créixer un 0,4% intertrimestral en el tercer trimestre de 2026."
-        },
-        {
-          "headline": "Mercat laboral espanyol amb rècord d'ocupats",
-          "detail": "Espanya continua sent un dels mercats laborals més dinàmics d'Europa, amb més de 22,7 milions de persones ocupades, un màxim històric i 25 trimestres consecutius de creació d'ocupació. No obstant això, el país encara registra una de les taxes d'atur més elevades de la UE (10,2%), tot i no ser ja la més alta."
+          "headline": "Creixement i ocupació estables a Europa",
+          "detail": "La Comissió Europea ha revisat a l'alça les seves perspectives per a l'economia europea, que va mostrar una resiliència millor de l'esperada durant els tres primers trimestres del 2026. Es preveu que el creixement de l'ocupació s'alenteixi lleugerament, però la taxa d'atur es mantindrà prop del seu mínim històric, lleugerament per sobre del 6%."
         }
       ]
     },
@@ -34,20 +26,16 @@
       "title": "Espanya",
       "items": [
         {
-          "headline": "Previsions econòmiques a l'alça malgrat riscos",
-          "detail": "Brussel·les ha millorat les previsions de creixement per a Espanya, però alerta que la falta d'habitatge i els preus elevats podrien limitar la mobilitat laboral i l'arribada de nous treballadors, afectant negativament el mercat laboral."
+          "headline": "Moderació de la inflació i impacte en pensions",
+          "detail": "La inflació a Espanya va caure fins al 4,1% al novembre. Aquesta dada és crucial, ja que, si es confirma, les pensions contributives pujaran un 3,5% el 2027, segons la mitjana anual de la inflació."
         },
         {
-          "headline": "Caiguda del consum per vaga",
-          "detail": "El consum a Espanya va caure un 4% durant la setmana de la vaga de l'11 de novembre, segons un informe del BBVA."
+          "headline": "Dèficit comercial en augment i morositat a la baixa",
+          "detail": "El dèficit comercial d'Espanya es va ampliar al setembre a causa d'un creixement superior de les importacions respecte a les exportacions. D'altra banda, la taxa de morositat va registrar un nou mínim des de juliol del 2008, situant-se en el 2,50% al setembre."
         },
         {
-          "headline": "Mesures de suport a les famílies monoparentals",
-          "detail": "El 10 de novembre es va aprovar un Reial Decret-llei amb mesures urgents per al reconeixement i protecció de les famílies monoparentals, subratllant la menor inversió d'Espanya en suport familiar respecte a la mitjana europea."
-        },
-        {
-          "headline": "El deute públic espanyol sota el 100%",
-          "detail": "La Comissió Europea preveu que el deute públic espanyol es redueixi fins al 99,2% del PIB el 2026, baixant del llindar del 100% per primera vegada des del 2019."
+          "headline": "El consum minorista es manté contingut",
+          "detail": "El consum minorista a Espanya continua contingut, amb l'índex de comerç minorista a preus constants retrocedint un 1,0% a l'octubre, encadenant quatre mesos en terreny negatiu."
         }
       ]
     },
@@ -56,20 +44,12 @@
       "title": "Europa",
       "items": [
         {
-          "headline": "Preocupació per la inflació energètica",
-          "detail": "L'augment dels preus de l'energia ha estat el principal motor de la pujada de la inflació a l'eurozona, amb un increment del 21% a l'octubre respecte al 19% del setembre."
+          "headline": "Inflació en desacceleració, però pressions sobre el BCE",
+          "detail": "Les primeres estimacions de la inflació de novembre indiquen una desacceleració a països com França (2,9%) i Espanya (4,1%). Tanmateix, les pressions sobre el BCE per augmentar els tipus d'interès al desembre es mantenen, amb una previsió de l'IPC harmonitzat de l'Eurozona al 3,9%."
         },
         {
-          "headline": "El BCE reforça l'euro i la resiliència bancària",
-          "detail": "El BCE treballa per fer les seves línies de swap en euros més accessibles per a les banques centrals estrangeres, buscant donar més abast internacional a l'euro. A més, ha mantingut estables els requisits de capital per al 2027 i se centra en la resiliència financera i operativa dels bancs."
-        },
-        {
-          "headline": "Fusió bancària important a Europa",
-          "detail": "Alemanya i Unicredit han arribat a un acord per desencallar la primera gran fusió al sector financer europeu, amb el vistiplau de la Comissió Europea."
-        },
-        {
-          "headline": "Regne Unit busca suavitzar el Brexit",
-          "detail": "El Regne Unit planteja buscar nous acords amb la Unió Europea per suavitzar el Brexit, en un intent de recuperar part del pes econòmic i geopolític perdut."
+          "headline": "La Comissió Europea impulsa la lluita contra el dèficit fiscal",
+          "detail": "La Comissió Europea ha publicat la seva comunicació 'Mind the Gap 2026', destacant la necessitat de millorar el compliment fiscal i l'administració tributària per protegir les finances públiques i crear marge per a inversions."
         }
       ]
     },
@@ -78,16 +58,16 @@
       "title": "Món",
       "items": [
         {
-          "headline": "Dubtes sobre el 'boom' de la IA impacten els mercats",
-          "detail": "L'auge de la intel·ligència artificial (IA) genera dubtes en els mercats, amb l'Ibex 35 i altres borses europees registrant descensos. El BCE també ha alertat sobre els riscos 'sistèmics' per a l'estabilitat financera a causa d'una sobrevaloració de la IA."
+          "headline": "Tensions geopolítiques afecten els mercats energètics",
+          "detail": "Les renovades tensions geopolítiques, especialment al voltant de l'estret d'Ormuz i els conflictes en curs, han contribuït al repunt dels preus del cru i han provocat fortes oscil·lacions en el gas natural. L'Iraq va sorprendre en tallar el subministrament de petroli."
         },
         {
-          "headline": "Fort creixement de les exportacions xineses",
-          "detail": "Les exportacions de la Xina van mantenir un ritme de creixement interanual molt dinàmic a l'octubre, especialment impulsades per la venda de productes d'alta tecnologia."
+          "headline": "La política aranzelària de Trump torna a escena",
+          "detail": "L'administració nord-americana ha proposat nous aranzels sota la Secció 301, amb la Xina de nou en el punt de mira, afegint incertesa al comerç global."
         },
         {
-          "headline": "Preocupació pel deute sobirà global",
-          "detail": "Les creixents preocupacions sobre la sostenibilitat del deute sobirà en les principals economies avançades estan impulsant a l'alça els rendiments a llarg termini."
+          "headline": "Estabilització de l'economia xinesa",
+          "detail": "Els beneficis industrials a la Xina continuen expandint-se, reforçant les perspectives d'estabilització de l'economia xinesa."
         }
       ]
     },
@@ -96,16 +76,16 @@
       "title": "Mercats i inversions",
       "items": [
         {
-          "headline": "Caigudes generalitzades a les borses europees",
-          "detail": "L'Ibex 35 va perdre embranzida i va registrar una caiguda de gairebé el 0,9% el 20 de novembre, amb altres parquets europeus com Frankfurt, Milà, París i Londres també obrint en negatiu. La sortida a borsa d'Anthropic va tenir una demanda inicialment forta, però les seves accions van caure posteriorment."
+          "headline": "Rebot a les borses nord-americanes",
+          "detail": "La renda variable nord-americana va tancar la setmana a l'alça, amb l'S&P 500 i el Nasdaq-100 avançant prop d'un 4%, impulsats pel rebot dels valors tecnològics i la solidesa de l'economia dels EUA."
         },
         {
-          "headline": "El dòlar s'enforteix",
-          "detail": "L'euro es va situar al voltant d'1,0978 dòlars el 20 de novembre. El dòlar nord-americà ha assolit el seu valor més alt del 2026 enfront d'algunes divises."
+          "headline": "L'euro perd terreny davant el dòlar",
+          "detail": "L'euro va tornar a perdre terreny enfront del dòlar, cotitzant en mínims des de l'abril del 2025."
         },
         {
-          "headline": "Estabilitat del petroli i caiguda de l'or",
-          "detail": "El barril de Brent es va situar en els 91,8 dòlars, mentre que el West Texas Intermediate (WTI) es va mantenir pràcticament pla. El gram d'or, en canvi, va registrar una caiguda."
+          "headline": "Volatilitat en matèries primeres",
+          "detail": "El cru va repuntar per les tensions geopolítiques, mentre que el gas natural va registrar fortes oscil·lacions. L'or va rebotar des d'un mínim de 15 mesos, però es manté per sota dels 4.000 dòlars per unça des de l'11 de novembre."
         }
       ]
     },
@@ -114,8 +94,8 @@
       "title": "Cripto",
       "items": [
         {
-          "headline": "Sense notícies destacades en l'última setmana",
-          "detail": "No s'han trobat notícies rellevants o moviments significatius en el mercat de criptomonedes durant els últims set dies."
+          "headline": "Mercat cripto relativament tranquil",
+          "detail": "Durant els últims 7 dies, no s'han registrat notícies o moviments destacats que hagin alterat significativament el panorama general del mercat de les criptomonedes, indicant una setmana de relativa calma."
         }
       ]
     },
@@ -124,15 +104,24 @@
       "title": "Curiositats",
       "items": [
         {
-          "headline": "Ciberatacs a infraestructures crítiques com neveres de supermercats",
-          "detail": "Uns ciberatacs recents han pres el control remot de sistemes de refrigeració en centenars de supermercats europeus i fins i tot han afectat les càmeres de plasma d'un banc de sang a França, posant de manifest la fragilitat de la societat cada vegada més connectada i els riscos de sabotatge no sofisticat."
+          "headline": "Black Friday impulsa la facturació",
+          "detail": "Aquesta setmana s'ha celebrat el Black Friday, un esdeveniment comercial que marca el cap de setmana amb la major facturació de l'any."
+        },
+        {
+          "headline": "Despesa en habitatge a Espanya",
+          "detail": "La despesa en habitatge a Espanya ha baixat al 16% de la renda, situant-se per sota de la mitjana de la Unió Europea."
+        },
+        {
+          "headline": "Impacte potencial de la IA en l'ocupació",
+          "detail": "La Comissió Europea assenyala que, si bé una adopció més ràpida de la intel·ligència artificial (IA) podria impulsar la productivitat, també podria plantejar reptes significatius per als mercats laborals."
         }
       ]
     }
   ],
   "takeaways": [
-    "La inflació persisteix a Europa, amb el BCE preparat per apujar tipus al desembre.",
-    "Espanya destaca pel seu dinamisme econòmic, liderant el creixement de l'eurozona i la creació d'ocupació, però amb reptes en inflació i accés a l'habitatge.",
-    "Els mercats financers mostren cautela, amb descensos en les borses europees influïts pels dubtes sobre la intel·ligència artificial i les preocupacions sobre el deute sobirà."
+    "La inflació es modera a Espanya i França, donant un lleuger respir als consumidors i estabilitzant les previsions per a les pensions.",
+    "El BCE es prepara per a una possible pujada de tipus al desembre i ha anunciat el nomenament de Pablo Hernández de Cos com a nou president.",
+    "Les tensions geopolítiques continuen sent un factor clau, impulsant la volatilitat i els preus en els mercats energètics mundials.",
+    "Els mercats borsaris nord-americans han mostrat un rebot impulsat pel sector tecnològic, mentre que l'euro ha continuat perdent valor davant el dòlar."
   ]
 }
